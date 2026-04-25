@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="120" y="120" width="960" height="560" rx="32" fill="#2d5f3b" opacity="0.15"/>
+  <rect x="260" y="260" width="100" height="280" rx="24" fill="#5b3623"/>
+  <rect x="420" y="220" width="100" height="320" rx="24" fill="#2e1b12"/>
+  <rect x="580" y="260" width="100" height="280" rx="24" fill="#9f2f2f"/>
+  <rect x="740" y="230" width="100" height="310" rx="24" fill="#4d8c5f"/>
+  <text x="600" y="670" text-anchor="middle" font-size="42" fill="#2e1b12" font-family="Arial">Placeholder: Liquour bottles</text>
+</svg>

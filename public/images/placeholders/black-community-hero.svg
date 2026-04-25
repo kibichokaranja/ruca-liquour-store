@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#fbf6ef"/>
+  <rect x="80" y="120" width="1040" height="560" rx="28" fill="#2e1b12" opacity="0.08"/>
+  <circle cx="350" cy="360" r="120" fill="#5b3623"/>
+  <circle cx="600" cy="340" r="110" fill="#2d5f3b"/>
+  <circle cx="850" cy="360" r="120" fill="#9f2f2f"/>
+  <text x="600" y="680" text-anchor="middle" font-size="42" fill="#2e1b12" font-family="Arial">Placeholder: Black community photo</text>
+</svg>
